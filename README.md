@@ -35,12 +35,21 @@ Una aplicación moderna de Android para explorar y gestionar libros utilizando l
 | Coil (Imágenes) | Gson | Navigation Component |
 | StateFlow | SharedPreferences | ViewModel |
 
-## 🚀 Quick Start
+## 📥 Descarga Directa
+
+### APK Lista para Instalar
+**[⬇️ Descargar MiLibreria-v1.0.apk](releases/v1.0/MiLibreria-v1.0.apk)**
+
+- ✅ **APK firmada** y lista para instalar
+- 📱 **Compatible** con Android 5.0+
+- 📋 **Instrucciones** en [releases/v1.0/README.md](releases/v1.0/README.md)
+
+## 🚀 Desarrollo
 
 ```bash
 # 1. Clona el repositorio
-git clone https://github.com/DonGeeo87/MiLibreria.git
-cd MiLibreria
+git clone https://github.com/DonGeeo87/Mi-Libreria-App.git
+cd Mi-Libreria-App
 
 # 2. Abre en Android Studio
 # File → Open → Selecciona la carpeta del proyecto
