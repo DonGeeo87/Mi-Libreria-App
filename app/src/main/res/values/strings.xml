@@ -1,0 +1,70 @@
+<resources>
+    <!-- Nombre de la aplicación -->
+    <string name="app_name">Mi Librería</string>
+    
+    <!-- Textos de navegación -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_cart">Carrito</string>
+    <string name="nav_profile">Perfil</string>
+    
+    <!-- Textos de la pantalla principal -->
+    <string name="home_title">Mi Librería</string>
+    <string name="search_hint">Buscar libros...</string>
+    <string name="search_placeholder">Título, autor, género...</string>
+    <string name="popular_books">Libros Populares</string>
+    <string name="new_releases">Nuevos Lanzamientos</string>
+    
+    <!-- Textos de libros -->
+    <string name="book_details">Detalles del Libro</string>
+    <string name="book_author">Autor</string>
+    <string name="book_published">Publicado</string>
+    <string name="book_description">Descripción</string>
+    <string name="book_price">Precio</string>
+    <string name="book_isbn">ISBN</string>
+    <string name="book_subjects">Temas</string>
+    <string name="book_no_cover">Sin portada</string>
+    
+    <!-- Textos de carrito -->
+    <string name="add_to_cart">Agregar al carrito</string>
+    <string name="remove_from_cart">Quitar del carrito</string>
+    <string name="cart_title">Carrito de Compras</string>
+    <string name="cart_empty">Tu carrito está vacío</string>
+    <string name="cart_total">Total</string>
+    <string name="cart_checkout">Finalizar Compra</string>
+    
+    <!-- Mensajes de estado -->
+    <string name="loading">Cargando...</string>
+    <string name="loading_books">Cargando libros...</string>
+    <string name="error_network">Error de conexión. Verifica tu internet.</string>
+    <string name="error_api">Error al cargar los libros. Intenta nuevamente.</string>
+    <string name="error_generic">Algo salió mal. Por favor, intenta de nuevo.</string>
+    <string name="no_books_found">No se encontraron libros.</string>
+    <string name="retry">Reintentar</string>
+    
+    <!-- Mensajes de confirmación -->
+    <string name="added_to_cart">Libro agregado al carrito</string>
+    <string name="removed_from_cart">Libro eliminado del carrito</string>
+    <string name="cart_updated">Carrito actualizado</string>
+    
+    <!-- Botones -->
+    <string name="btn_back">Regresar</string>
+    <string name="btn_search">Buscar</string>
+    <string name="btn_add">Agregar</string>
+    <string name="btn_remove">Quitar</string>
+    <string name="btn_clear">Limpiar</string>
+    <string name="btn_continue">Continuar</string>
+    
+    <!-- Accesibilidad -->
+    <string name="content_desc_search">Buscar libros</string>
+    <string name="content_desc_book_cover">Portada del libro</string>
+    <string name="content_desc_add_cart">Agregar al carrito</string>
+    <string name="content_desc_remove_cart">Quitar del carrito</string>
+    <string name="content_desc_back">Regresar</string>
+    <string name="content_desc_error">Error</string>
+    <string name="content_desc_loading">Cargando</string>
+    
+    <!-- Información de la aplicación -->
+    <string name="app_version">Versión 1.0.0</string>
+    <string name="app_developer">Desarrollado por Giorgio Interdonato Palacios</string>
+    <string name="app_description">Una aplicación moderna para explorar y comprar libros de la biblioteca digital más grande del mundo.</string>
+</resources>
